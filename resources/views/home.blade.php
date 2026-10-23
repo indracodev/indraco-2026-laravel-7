@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Perusahaan FMCG Terkemuka di Indonesia Sejak 1971 – INDRACO')
+@section('title', __('home_page_title'))
 
 @section('content')
 <section aria-labelledby="hero-banner-title">
@@ -302,7 +302,7 @@
                             <img src="{{ asset('images/landing-icon-email.png') }}" alt="" aria-hidden="true" loading="lazy" style="aspect-ratio: 1/1; width: 30%; object-fit: contain;">
                             <h3 class="card-title fs-5 fw-bold text-capitalize my-3">email</h3>
                             <p class="card-text">
-                                <a href="{{ route('contact') }}" class="text-reset text-decoration-none opacity-75-hover">{{ $settings['contact_email'] ?? 'info@indraco.com' }}</a>
+                                <a href="{{ route('contact') }}" class="text-reset text-decoration-none opacity-75-hover">{{ $settings['contact_email'] ?? 'info@indracoglobal.com' }}</a>
                             </p>
                         </div>
                     </article>

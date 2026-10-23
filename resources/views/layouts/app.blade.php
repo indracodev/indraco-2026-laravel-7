@@ -80,10 +80,21 @@ data-bs-theme="@yield('html_theme')"
     @else
     @hasSection('canonical')<link rel="canonical" href="@yield('canonical')">@endif
     @endif
-
-    {{-- Google Analytics --}}
+    
+    
+    {{-- Google Analytics properti --}}
     @if (!empty($settings['google_analytics_id']))
-        <!-- Google tag (gtag.js) -->
+        <!-- Google tag analytic indracoglobal (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-QEH8RKKCD0"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        
+          gtag('config', 'G-QEH8RKKCD0');
+        </script>
+
+        <!-- Google tag anlytic indracocoffee (gtag.js) -->
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZKW7TJ40DB"></script>
         <script>
             window.dataLayer = window.dataLayer || [];
@@ -126,10 +137,18 @@ data-bs-theme="@yield('html_theme')"
     <!-- Custom CSS -->
     <link rel="stylesheet" href="{{ asset('css/theme.css') }}">
     <link rel="stylesheet" href="{{ asset('css/frontend.css') }}">
+    <style>
+        #menu #brand>li:last-child,
+        #menu #brand>li:last-of-type,
+        #tab-link-consumer-kopi-ceria {
+            display: none !important;
+        }
+    </style>
 
     @yield('styles')
 
-    <title>@yield('title', $defaultTitle)</title>
+    <!--<title>@yield('title', $defaultTitle)</title>-->
+    <title>@yield('title')</title>
 </head>
 
 <body>

@@ -30,3 +30,12 @@ yarn-error.log
 !/storage/framework/views/.gitignore
 /storage/logs/*
 !/storage/logs/.gitignore
+
+# Temporary archives, dumps & backup files
+*.zip
+*.tar.gz
+*.rar
+*.sql
+index_old.php
+/public/cncatalog/
+

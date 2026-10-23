@@ -81,7 +81,7 @@
                 <li class="vr"></li>
                 <li><a href="{{ route('terms') }}" class="text-reset hover-underline opacity-75-hover">{{ __('footbar_terms') }}</a></li>
             </ul>
-            <p class="text-muted text-capitalize">{{ __('footbar_developed_by') }} &copy; {{ date('Y') }} <b class="fw-bold">INDRACO</b>. {{ __('footbar_copyright') }}</p>
+            <p class="text-muted text-capitalize">{{ __('footbar_developed_by') }} &copy; {{ date('Y') }} <b class="fw-bold">Indraco Global Indonesia</b>. {{ __('footbar_copyright') }}</p>
         </div>
     </div>
 </footer>

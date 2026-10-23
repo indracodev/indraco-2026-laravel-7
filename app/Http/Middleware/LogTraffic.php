@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Session;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Http;
 
 class LogTraffic
 {
@@ -35,11 +36,26 @@ class LogTraffic
                 $ua = $request->userAgent();
 
                 // GeoIP
-                $countryCode = Cache::remember('geoip_' . $ip, 86400, function() use ($ip) {
+                $countryCode = Cache::remember('geoip_' . $ip, 86400, function() use ($request, $ip) {
                     try {
                         if ($ip === '127.0.0.1' || $ip === '::1') return 'ID';
-                        $data = @json_decode(file_get_contents("http://ip-api.com/json/{$ip}?fields=status,countryCode"));
-                        return ($data && $data->status === 'success') ? $data->countryCode : null;
+
+                        if ($request->hasHeader('CF-IPCountry')) {
+                            return $request->header('CF-IPCountry');
+                        }
+
+                        $response = Http::timeout(2)->get("http://ip-api.com/json/{$ip}", [
+                            'fields' => 'status,countryCode'
+                        ]);
+
+                        if ($response->successful()) {
+                            $data = $response->json();
+                            return ($data && isset($data['status']) && $data['status'] === 'success') 
+                                ? $data['countryCode'] 
+                                : null;
+                        }
+
+                        return null;
                     } catch (\Exception $e) { return null; }
                 });
 

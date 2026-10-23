@@ -1,0 +1,5 @@
+﻿{
+  "Description": "Domain ownership verification file for Microsoft 365 - place in the website root",
+  "Domain": "indracocoffee.com",
+  "Id": "c2213c24-74c4-4c57-a161-09212247b3c4"
+}

@@ -74,6 +74,7 @@
                                     'consumer-ucafe'       => 'nav_ucafe',
                                     'consumer-balicafe'    => 'nav_balicafe',
                                     'consumer-uang-emas'   => 'nav_uang_emas',
+                                    'consumer-kopi-ceria'   => 'nav_kopi_ceria',
                                 ];
                                 $descKeyMap = [
                                     'service-kopi'    => 'navdesc_coffee',

@@ -116,9 +116,8 @@
                     <h3 class="fs-5 text-capitalize mb-4">PT. Indraco Global Indonesia</h3>
                     <p class="mb-0" style="max-width: 350px">
                         <a href="https://maps.app.goo.gl/vLD5kH5WLryYcZwy6" target="_blank"
-                            class="text-reset text-decoration-none">Jl. Semeru No. 133-135 Bambe, Kec. Driyorejo. Gresik
-                            61177
-                            Jawa Timur - Indonesia</a>
+                            class="text-reset text-decoration-none">Jl. Semeru No. 133-135 Bambe, Driyorejo Gresik
+                            61177 - Indonesia</a>
                         <br><br>
                         <b>T</b>. <a href="tel:+62317668777" target="_blank" class="text-reset text-decoration-none">+62
                             31
@@ -132,10 +131,10 @@
                             31
                             766 9590</a>
                         <br>
-                        <b>E</b>. <a href="mailto:info@indraco.com" target="_blank"
-                            class="text-reset text-decoration-none">info@indraco.com</a>
+                        <b>E</b>. <a href="mailto:info@indracoglobal.com" target="_blank"
+                            class="text-reset text-decoration-none">info@indracoglobal.com</a>
                         <br><br>
-                        <a href="https://indracocoffee.com" target="_blank" class="text-reset text-decoration-none">www.indracocoffee.com</a>
+                        <a href="https://indracocoffee.com" target="_blank" class="text-reset text-decoration-none">www.indracoglobal.com</a>
                     </p>
                 </div>
 
@@ -147,24 +146,24 @@
                     </h5>
                     <ul class="mb-0">
                         <li>
-                            General Trade : <a href="mailto:getra@indraco.com"
-                                class="text-reset text-decoration-none">getra@indraco.com</a>
+                            General Trade : <a href="mailto:getra@indracoglobal.com"
+                                class="text-reset text-decoration-none">getra@indracoglobal.com</a>
                         </li>
                         <li>
-                            Modern Trade : <a href="mailto:motra@indraco.com"
-                                class="text-reset text-decoration-none">motra@indraco.com</a>
+                            Modern Trade : <a href="mailto:motra@indracoglobal.com"
+                                class="text-reset text-decoration-none">motra@indracoglobal.com</a>
                         </li>
                         <li>
-                            E-commerce : <a href="mailto:ecom@indraco.com"
-                                class="text-reset text-decoration-none">ecom@indraco.com</a>
+                            E-commerce : <a href="mailto:ecom@indracoglobal.com"
+                                class="text-reset text-decoration-none">ecom@indracoglobal.com</a>
                         </li>
                         <li>
-                            Food Service : <a href="mailto:fopro@indraco.com"
-                                class="text-reset text-decoration-none">fopro@indraco.com</a>
+                            Food Service : <a href="mailto:fopro@indracoglobal.com"
+                                class="text-reset text-decoration-none">fopro@indracoglobal.com</a>
                         </li>
                         <li>
-                            F&amp;B Services : <a href="mailto:fobev@indraco.com"
-                                class="text-reset text-decoration-none">fobev@indraco.com</a>
+                            F&amp;B Services : <a href="mailto:fobev@indracoglobal.com"
+                                class="text-reset text-decoration-none">fobev@indracoglobal.com</a>
                         </li>
                     </ul>
                 </div>
@@ -177,8 +176,8 @@
                     </h5>
                     <ul class="mb-0">
                         <li>
-                            {{ __('contact_8') }} : <a href="mailto:inbus@indraco.com"
-                                class="text-reset text-decoration-none">inbus@indraco.com</a>
+                            {{ __('contact_8') }} : <a href="mailto:inbus@indracoglobal.com"
+                                class="text-reset text-decoration-none">inbus@indracoglobal.com</a>
                         </li>
                     </ul>
                 </div>
